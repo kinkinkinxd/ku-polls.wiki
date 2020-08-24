@@ -6,4 +6,4 @@
 4. Feasible
 5. Necessary
 6. Unambiguous
-7. testable
+7. Testable
