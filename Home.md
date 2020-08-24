@@ -1,4 +1,4 @@
-## Welcome to the ku-polls wiki!
-[Vision Statement](https://github.com/kinkinkinxd/ku-polls/wiki/Vision%20Statement)
+# KU-polls project
+*[Vision Statement](https://github.com/kinkinkinxd/ku-polls/wiki/Vision%20Statement)
 
-[Requirements](https://github.com/kinkinkinxd/ku-polls/wiki/Requirements)
+*[Requirements](https://github.com/kinkinkinxd/ku-polls/wiki/Requirements)
