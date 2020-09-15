@@ -6,7 +6,8 @@ a working Django web app that displays a list of poll questions, allows web visi
 1. Visitors can see a list of available polls.
 2. Visitors can see a result of the polls and count of all votes.
 3. The polls have a publication date and can see the polls after the starting date.
-
+## Tasks
+[Project board for iteration 1.](https://github.com/kinkinkinxd/ku-polls/projects/1)
 ## Evaluation Criteria
 1. Visitors can select polls and vote for a choice.
 2. Visitors can see a result of the polls and count of all votes.
